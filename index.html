@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrianz Bambi | ECE Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d2733;
+    --muted: #5a6573;
+    --navy: #1f3a5f;
+    --gold: #a4925a;
+    --line: #e3e6ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161b22;
+      --text: #e6e9ed;
+      --muted: #a3acb8;
+      --navy: #9fbbe0;
+      --gold: #c9b77c;
+      --line: #2c333d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Work Sans", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  nav {
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    justify-content: center;
+    z-index: 5;
+  }
+  nav a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  nav a:hover { text-decoration: underline; }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+  }
+  section {
+    padding-top: 50px;
+    scroll-margin-top: 60px;
+  }
+  h1 {
+    font-size: 2.2rem;
+    margin: 0 0 4px;
+    color: var(--navy);
+  }
+  h2 {
+    font-size: 1.5rem;
+    color: var(--navy);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 4px;
+    margin-bottom: 18px;
+  }
+  h3 {
+    font-size: 1.15rem;
+    margin: 28px 0 4px;
+  }
+  .sub { color: var(--muted); margin-top: 0; }
+  .intro {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    padding-top: 40px;
+  }
+  .intro img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  figure { margin: 20px 0; }
+  figure img {
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+  }
+  figcaption {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .date { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+  a { color: var(--navy); }
+  .btn {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--bg);
+    padding: 9px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 10px;
+  }
+  .resume-frame {
+    width: 100%;
+    height: 700px;
+    border: 1px solid var(--line);
+    margin-top: 18px;
+  }
+  ul { padding-left: 20px; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 30px 0;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 600px) {
+    .intro { flex-direction: column; text-align: center; }
+    .resume-frame { height: 450px; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About Me</a>
+  <a href="#resume">Resume</a>
+  <a href="#goals">Career Goals</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="home" class="intro">
+  <img src="images/headshot.jpg" alt="Photo of Shrianz Bambi">
+  <div>
+    <h1>Shrianz Bambi</h1>
+    <p class="sub">Electrical Engineering at Georgia Tech</p>
+    <p>Hi, I'm Shrianz. I'm an Electrical Engineering student at Georgia Tech with threads in Bioengineering and Electronic Devices. I like building things that mix hardware and software, and I enjoy teaching and leading teams just as much. This site has my background, my projects, and where I'm hoping to go from here.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I'm from Cumming, Georgia, and I first got into engineering on my high school VEX Robotics team. I started out helping with the build and ended up as CAD lead and one of the programmers. There's a specific kind of stress that comes from writing a 15 second autonomous routine and watching it either work perfectly or drive into a wall in front of a crowd. I learned more from the times it failed, and by the end our team had won a Design Award and qualified for State twice and Worlds once.</p>
+  <p>I also spent alot of time on software. In 2025 I worked on SATurnBound, an adaptive SAT prep platform that grew to about 5,000 active users. It was the first time I saw something I built being used by thousands of students everyday.</p>
+  <p>Teaching has been a big part of my life too. As Vice President of my school's International Research Olympiad team, I designed a research methods curriculum and helped prepare 30+ students for the competition at Harvard. I also taught karate to kids for over a year. Getting a room full of seven year olds to focus is honestly good practice for explaining anything.</p>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <p>My current resume is below. You can also open it in a new tab or download a copy.</p>
+  <a class="btn" href="resume.pdf" target="_blank">View Resume</a>
+  <a class="btn" href="resume.pdf" download>Download PDF</a>
+  <iframe class="resume-frame" src="resume.pdf" title="Shrianz Bambi resume"></iframe>
+</section>
+
+<section id="goals">
+  <h2>Career Goals</h2>
+  <p>My short term goal is to land an electrical engineering internship for Summer 2027 where I can use both my technical skills and the leadership experience I built through robotics, tutoring and teaching. Long term, I want to work as an engineer on hardware that people actually rely on, and eventually move into a technical lead role where I'm designing systems and helping guide a team.</p>
+  <p>My two threads were picked with this in mind. Electronic Devices covers how devices and chips are made and how they behave, through courses like Semiconductor Devices and IC Fabrication. Bioengineering connects electronics to the human body, with courses like Biomedical Instrumentation and Engineering Electrophysiology. Its a combination that lets me work on the device level while still seeing how the technology gets used.</p>
+  <figure>
+    <img src="images/roadmap.png" alt="Timeline of planned ECE courses">
+    <figcaption>My planned course path from my ECE Roadmap.</figcaption>
+  </figure>
+  <h3>How I plan to get there</h3>
+  <ul>
+    <li>Year 1: Build a strong base in digital design, circuits and programming, and get involved with ECE organizations.</li>
+    <li>Year 2: Take microelectronics, electromagnetics and semiconductor devices, work on hands on projects, and complete my first engineering internship.</li>
+    <li>Year 3: Finish my thread courses and senior design, get more industry experience, and decide on my path after graduation.</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <h3>Discovery Project</h3>
+  <p class="date">ECE 1100, Fall 2026</p>
+  <p>Coming soon. I'm still finishing this project and will post the full write up, photos and results here before the Discovery Project Showcase.</p>
+
+  <h3>SATurnBound</h3>
+  <p class="date">Aug 2025</p>
+  <p>SATurnBound is an adaptive SAT prep platform. I built the question generation and personalized analytics features and engineered the adaptive difficulty algorithm, which picks practice sets based on each student's performance so they spend more time on what they struggle with. The platform reached 5,000 active users and 1.4 million social media impressions. I also directed a team of five interns on curriculum design, which cleared a content bottleneck that had been slowing down feature development.</p>
+  <figure>
+    <img src="images/saturnbound.jpg" alt="SATurnBound home page">
+    <figcaption>The SATurnBound home page.</figcaption>
+  </figure>
+
+  <h3>VEX Robotics Scoring Mechanism</h3>
+  <p class="date">Aug 2022 to May 2026</p>
+  <p>As CAD lead, I led the end to end design of our robot's scoring mechanism in SolidWorks and Autodesk Inventor. The final design earned the tournament's Design Award for best engineered robot at a regional competition. I also programmed autonomous routines that had to run reliably in a 15 second window, which helped the team qualify for State twice and Worlds once.</p>
+  <figure>
+    <img src="images/vex-robot.jpg" alt="Side view of the VEX robot">
+    <figcaption>Our robot on the practice field.</figcaption>
+  </figure>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I'm looking for electrical engineering internships for Summer 2027. Feel free to reach out.</p>
+  <p>Email: <a href="mailto:shrianz@gmail.com">shrianz@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>Shrianz Bambi, Georgia Tech ECE</footer>
+
+</body>
+</html>
