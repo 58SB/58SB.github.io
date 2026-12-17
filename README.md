@@ -4,6 +4,7 @@ Final project website for Chinese Studies, Georgia Tech, Fall 2026.
 
 ## Putting it on GitHub Pages
 
+
 1. Make a new public repository on GitHub.
 2. Upload everything in this folder (index.html, the css folder, the images folder, and this README) to the repository.
 3. Go to Settings, then Pages. Under "Build and deployment" choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
